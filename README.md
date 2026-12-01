@@ -42,6 +42,10 @@ to `~/Videos/Recordings`. Settings live in `~/.config/shotlet/config.json`;
 `~/.config/shotlet/style.css` (GTK CSS, classes `shotlet-bar`,
 `shotlet-menu`, `shotlet-pill`, `shotlet-thumb`) restyles it.
 
+`"accent": "#89b4fa"` in `config.json` changes the colour of the selection,
+the highlighted window and the buttons (mauve by default); `style.css` can
+use it as `@shotlet_accent`.
+
 ## Uploading
 
 `~/.config/shotlet/uploaders.conf` (written with examples the first time
