@@ -17,6 +17,10 @@ on the one of macOS (⌘⇧5): a floating bar with
 It is one Python file (GTK 4 on a layer-shell surface); the work is done by
 `grim` and `wf-recorder`.
 
+![shotlet demo: the toolbar opens from the bar, a screenshot of the whole screen is taken and its thumbnail slides into the corner](docs/demo.gif)
+
+The same in better quality: [docs/demo.mp4](docs/demo.mp4) (16 s).
+
 ## Use
 
     shotlet            open the toolbar (again: close it; while recording: stop)
