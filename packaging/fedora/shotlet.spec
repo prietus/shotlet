@@ -1,5 +1,5 @@
 Name:           shotlet
-Version:        0.1.2
+Version:        0.1.3
 Release:        1%{?dist}
 Summary:        Screenshot and screen recording toolbar for Wayland
 
@@ -51,5 +51,9 @@ install -Dpm 0755 shotlet %{buildroot}%{_bindir}/shotlet
 
 
 %changelog
+* Tue Dec 01 2026 Carlos Prieto Ortiz <prietus@live.com> - 0.1.3-1
+- "accent": the colour of the selection, the highlighted window and the
+  buttons; style.css can use it as @shotlet_accent
+
 * Mon Nov 23 2026 Carlos Prieto Ortiz <prietus@live.com> - 0.1.2-1
 - First Fedora package
